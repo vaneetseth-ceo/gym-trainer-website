@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Celebrity fitness trainer & transformation expert. Proof-first results, disciplined precision, and uncompromising standards for high-net-worth individuals.">
+<meta name="theme-color" content="#121414">
+<title>Elite Performance | Architect of Transformations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: { extend: {
+    colors: {
+      "on-primary-fixed":"#241a00","tertiary-fixed":"#dbe1ff","primary-container":"#d4af37",
+      "primary":"#f2ca50","error-container":"#93000a","surface-tint":"#e9c349","surface":"#121414",
+      "tertiary":"#bfcdff","on-error-container":"#ffdad6","secondary-fixed":"#e5e2e1",
+      "surface-bright":"#37393a","secondary":"#c8c6c5","on-secondary":"#313030",
+      "outline-variant":"#4d4635","primary-fixed":"#ffe088","tertiary-fixed-dim":"#b4c5ff",
+      "primary-fixed-dim":"#e9c349","surface-container-low":"#1a1c1c","on-secondary-container":"#bab8b7",
+      "status-error":"#FF4B2B","surface-dim":"#121414","on-secondary-fixed-variant":"#474646",
+      "on-surface":"#e2e2e2","charcoal-surface":"#1A1A1A","on-tertiary-container":"#254188",
+      "surface-container":"#1e2020","charcoal-muted":"#2A2A2A","electric-blue":"#2E5BFF",
+      "inverse-on-surface":"#2f3131","secondary-fixed-dim":"#c8c6c5","on-tertiary":"#082b72",
+      "on-tertiary-fixed":"#00174b","on-primary-container":"#554300","on-surface-variant":"#d0c5af",
+      "surface-container-high":"#282a2b","tertiary-container":"#97b0ff","outline":"#99907c",
+      "on-primary":"#3c2f00","on-secondary-fixed":"#1c1b1b","on-background":"#e2e2e2",
+      "surface-container-highest":"#333535","on-tertiary-fixed-variant":"#274188",
+      "background":"#121414","inverse-primary":"#735c00","surface-container-lowest":"#0c0f0f",
+      "secondary-container":"#4a4949","surface-variant":"#333535","inverse-surface":"#e2e2e2",
+      "on-primary-fixed-variant":"#574500","on-error":"#690005","error":"#ffb4ab"
+    },
+    borderRadius: {"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},
+    spacing: {"section-padding-desktop":"120px","container-max":"1280px","gutter":"24px","unit":"8px","section-padding-mobile":"64px"},
+    fontFamily: {
+      "body-md":["Hanken Grotesk"],"body-lg":["Hanken Grotesk"],"label-caps":["JetBrains Mono"],
+      "mantra-italic":["Hanken Grotesk"],"headline-lg-mobile":["Oswald"],"headline-lg":["Oswald"],
+      "headline-xl":["Oswald"],"headline-md":["Oswald"]
+    },
+    fontSize: {
+      "body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],
+      "body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],
+      "label-caps":["14px",{"lineHeight":"20px","letterSpacing":"0.1em","fontWeight":"500"}],
+      "mantra-italic":["24px",{"lineHeight":"36px","fontWeight":"300"}],
+      "headline-lg-mobile":["32px",{"lineHeight":"40px","fontWeight":"700"}],
+      "headline-lg":["48px",{"lineHeight":"56px","fontWeight":"700"}],
+      "headline-xl":["72px",{"lineHeight":"80px","letterSpacing":"-0.02em","fontWeight":"700"}],
+      "headline-md":["32px",{"lineHeight":"40px","fontWeight":"600"}]
+    }
+  }}
+};</script>
+</head>
+<body data-page="home" class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary selection:text-on-primary pb-16 md:pb-0">
+<!-- Shared Header -->
+<header class="fixed top-0 w-full z-50 bg-background/95 border-b border-outline-variant/10 backdrop-blur-md">
+  <div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+    <a class="font-headline-md text-headline-md font-bold text-primary tracking-tighter uppercase" href="index.html">ELITE PERFORMANCE</a>
+    <nav class="hidden md:flex gap-8 items-center">
+      <a data-nav="home" class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="index.html">Home</a>
+      <a data-nav="about" class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="about.html">About</a>
+      <a data-nav="services" class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+      <a data-nav="results" class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="results.html">Results</a>
+      <a data-nav="techniques" class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="techniques.html">Techniques</a>
+      <a data-nav="contact" class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="hidden md:inline-flex bg-primary text-on-primary font-headline-md text-base px-6 py-2 uppercase font-bold tracking-wide hover:bg-white transition-colors duration-300">Start Transformation</a>
+    <button data-menu-toggle aria-label="Open menu" aria-expanded="false" class="md:hidden text-primary p-2">
+      <span class="material-symbols-outlined text-3xl">menu</span>
+    </button>
+  </div>
+</header>
+<!-- Mobile drawer -->
+<div data-overlay class="ep-overlay fixed inset-0 bg-black/60 z-[60] md:hidden"></div>
+<aside data-drawer class="ep-drawer fixed top-0 right-0 h-full w-72 bg-charcoal-surface border-l border-outline-variant/20 z-[70] md:hidden flex flex-col p-6">
+  <div class="flex justify-between items-center mb-8">
+    <span class="font-headline-md text-primary font-bold uppercase tracking-tighter">Menu</span>
+    <button data-drawer-close aria-label="Close menu" class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined text-3xl">close</span></button>
+  </div>
+  <nav class="flex flex-col gap-5">
+    <a data-nav="home" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+      <a data-nav="about" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="about.html">About</a>
+      <a data-nav="services" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="services.html">Services</a>
+      <a data-nav="results" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="results.html">Results</a>
+      <a data-nav="techniques" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="techniques.html">Techniques</a>
+      <a data-nav="contact" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="mt-auto bg-primary text-on-primary font-headline-md text-center py-3 uppercase font-bold mt-8">Book Session</a>
+</aside>
+<main>
+<!-- Hero Section -->
+<header class="relative pt-[120px] pb-section-padding-mobile px-gutter min-h-[751px] flex flex-col justify-end border-b border-charcoal-muted">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img class="w-full h-full object-cover opacity-60 mix-blend-luminosity" data-alt="A cinematic, high-contrast, black and white portrait of an elite athletic trainer in a dimly lit, high-end industrial gym. The lighting is dramatic, emphasizing intense focus and physical discipline. The aesthetic is gritty and premium, with subtle metallic lighting accents in the background reflecting off heavy equipment. Deep shadows and sharp highlights dominate the aggressive scene." alt="A cinematic, high-contrast, black and white portrait of an elite athletic trainer in a dimly lit, high-end industrial gym. The lighting is dramatic, emphasizing intense focus and physical discipline. The aesthetic is gritty and premium, with subtle metallic lighting accents in the background reflecting off heavy equipment. Deep shadows and sharp highlights dominate the aggressive scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg-2AHKmOFXVWY-OcR6KskVpaxMAjr7IpEADyIglQocpaujtHGD_XvVdbOySKdlQ0irN7dF7RKUYIwecj8uVmCmV-B57b7oSDnxee3GUnhIrknLW9NzWtrOXx6MSkFdXMziJnj1C_4pEVkEvaCFitW_qFWldNlWf5-3ASbs0vVXxy_Hc2k0NjqBEnboi-sJ0sl7k3QkLC0AnY33RsXPk30CPDa4I2mskghqA4ycnHU4C-IXR7bMhPO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/90 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/50 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto">
+<div class="inline-flex items-center gap-2 bg-charcoal-surface/80 border border-charcoal-muted px-3 py-1 mb-6 rounded-DEFAULT backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-widest">MOST CERTIFIED AUTHORITY</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface uppercase mb-4 leading-none tracking-tight">
+                The Architect<br/>
+<span class="text-primary">Of Elite</span><br/>
+                Transformations
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-sm md:max-w-xl">
+                Proof-first results. No decorative fluff. Just disciplined precision, overwhelming expertise, and uncompromising standards for high-net-worth individuals.
+            </p>
+</div>
+</header>
+<!-- Stats Bar -->
+<section class="bg-charcoal-surface border-b border-charcoal-muted py-8 px-gutter">
+<div class="max-w-container-max mx-auto flex flex-wrap gap-8 justify-between md:justify-start md:gap-24">
+<div class="flex flex-col gap-1">
+<div class="font-headline-md text-headline-md text-primary leading-none">25+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Years Active</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="font-headline-md text-headline-md text-primary leading-none">1000+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Lives Changed</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="font-headline-md text-headline-md text-primary leading-none">15</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Global Certs</div>
+</div>
+</div>
+</section>
+<!-- Programs (Core Methodologies) -->
+<section class="py-section-padding-mobile px-gutter bg-background">
+<div class="max-w-container-max mx-auto">
+<div class="flex items-center justify-between border-b border-charcoal-muted pb-4 mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase tracking-tight">Core Methodologies</h2>
+<span class="material-symbols-outlined text-charcoal-muted text-[32px]">fitness_center</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Program Card 1 -->
+<a class="group block bg-charcoal-surface border border-charcoal-muted p-6 rounded-DEFAULT transition-all duration-300 hover:border-primary/50 relative overflow-hidden" href="contact.html">
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary/5 rounded-bl-full transition-transform duration-500 group-hover:scale-150"></div>
+<div class="relative z-10">
+<div class="font-label-caps text-label-caps text-charcoal-muted mb-4 group-hover:text-primary/50 transition-colors">01</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 uppercase">1-on-1 Elite</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Bespoke physical architecture and hyper-personalized programming for immediate, undeniable results.</p>
+<div class="flex items-center gap-2 font-label-caps text-label-caps text-primary">
+<span>APPLY NOW</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Program Card 2 -->
+<a class="group block bg-charcoal-surface border border-charcoal-muted p-6 rounded-DEFAULT transition-all duration-300 hover:border-primary/50 relative overflow-hidden" href="contact.html">
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary/5 rounded-bl-full transition-transform duration-500 group-hover:scale-150"></div>
+<div class="relative z-10">
+<div class="font-label-caps text-label-caps text-charcoal-muted mb-4 group-hover:text-primary/50 transition-colors">02</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 uppercase">Online Protocol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Data-driven remote coaching frameworks requiring strict adherence and daily metric tracking.</p>
+<div class="flex items-center gap-2 font-label-caps text-label-caps text-primary">
+<span>START PROTOCOL</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+<!-- Program Card 3 -->
+<a class="group block bg-charcoal-surface border border-charcoal-muted p-6 rounded-DEFAULT transition-all duration-300 hover:border-primary/50 relative overflow-hidden" href="contact.html">
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary/5 rounded-bl-full transition-transform duration-500 group-hover:scale-150"></div>
+<div class="relative z-10">
+<div class="font-label-caps text-label-caps text-charcoal-muted mb-4 group-hover:text-primary/50 transition-colors">03</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 uppercase">Corporate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Executive endurance and stress-proofing seminars designed to maximize high-level corporate performance.</p>
+<div class="flex items-center gap-2 font-label-caps text-label-caps text-primary">
+<span>VIEW DETAILS</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Mastery of Movement (Side Scrolling) -->
+<section class="py-section-padding-mobile bg-charcoal-surface border-y border-charcoal-muted overflow-hidden">
+<div class="px-gutter max-w-container-max mx-auto mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase tracking-tight">Mastery of Movement</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-md">Technical superiority achieved through certified biomechanical perfection.</p>
+</div>
+<div class="flex overflow-x-auto snap-x snap-mandatory gap-4 px-gutter pb-8 hide-scrollbar">
+<!-- Mastery Item 1 -->
+<div class="snap-center shrink-0 w-[300px] md:w-[400px] bg-background border border-charcoal-muted rounded-DEFAULT overflow-hidden group">
+<div class="h-[220px] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="A dynamic, low-angle shot of an elite athlete performing a complex Animal Flow movement on a matte black studio floor. High contrast lighting with a dark charcoal background. The athlete's form is precise, muscular, and powerful. The overall mood is deeply disciplined, technical, and premium, utilizing harsh shadows and sharp highlights." alt="A dynamic, low-angle shot of an elite athlete performing a complex Animal Flow movement on a matte black studio floor. High contrast lighting with a dark charcoal background. The athlete's form is precise, muscular, and powerful. The overall mood is deeply disciplined, technical, and premium, utilizing harsh shadows and sharp highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApsdREzVqDOOIjqqgndpa002YZrZEz9Wk6ykd-7eJQs1Peo5RxdYRTLaax8w04fh_FB4GQRz3PSu5rI3xVnHlmo0cO-JvxK4qzf6f1nXKmdwwpbnZgKOL_VnebtnhdY4p1a5U7IvJp_wrq7Y6zYfnS0_tN3iyhFLGfNtU8I93VAESqMAH3qWXc-epUVvZteBVOFh3mNWygPxdy9eYjnMrs1Je1DLR6mdRfUYKpZTlJFWcYw7eqEJHQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 border border-primary/30 bg-background/50 backdrop-blur-sm px-2 py-1 rounded-DEFAULT">
+<span class="font-label-caps text-label-caps text-primary text-[10px]">CERTIFIED INSTRUCTOR</span>
+</div>
+</div>
+<div class="p-5 border-t border-charcoal-muted">
+<h4 class="font-headline-md text-headline-md text-on-surface text-[24px] uppercase mb-2">Animal Flow</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Ground-based movement mastery to unlock primal strength, mobility, and kinesthetic awareness.</p>
+</div>
+</div>
+<!-- Mastery Item 2 -->
+<div class="snap-center shrink-0 w-[300px] md:w-[400px] bg-background border border-charcoal-muted rounded-DEFAULT overflow-hidden group">
+<div class="h-[220px] relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="An elite athlete suspended mid-air on gymnastics rings in a minimalist, brutalist training facility. Strong directional lighting casting harsh, dramatic shadows. The color palette is strictly deep blacks, dark grays, and stark whites, evoking a raw sense of undeniable power, strict discipline, and high-end fitness authority." alt="An elite athlete suspended mid-air on gymnastics rings in a minimalist, brutalist training facility. Strong directional lighting casting harsh, dramatic shadows. The color palette is strictly deep blacks, dark grays, and stark whites, evoking a raw sense of undeniable power, strict discipline, and high-end fitness authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWoXd_ouOdO0imTbrTV7silvfMKb2_ju3Yui5GJD-l-OBTi2O1xtMmhkL9GOJTfzm1c_GcwucXozXRaKi29YlI6Ym8_i7PK6oGXnByk-z6mP3ghU8Dfqk1zb4RwaTUn6Jk3y7X1YAjLiPu7Y9jlqsAbu45z8h_hqHc4wEs19BC4Q6dJ8Y6G1tA3NBTKbxhcDjKitFneyUeeUeut2-pECOpPaecp2dWuvEeki30FIhg2UDaYd5_cw7s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 border border-primary/30 bg-background/50 backdrop-blur-sm px-2 py-1 rounded-DEFAULT">
+<span class="font-label-caps text-label-caps text-primary text-[10px]">MASTER LEVEL</span>
+</div>
+</div>
+<div class="p-5 border-t border-charcoal-muted">
+<h4 class="font-headline-md text-headline-md text-on-surface text-[24px] uppercase mb-2">Calisthenics</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Absolute bodyweight control leveraging advanced gymnastics principles for true functional power.</p>
+</div>
+</div>
+<!-- Mastery Item 3 -->
+<div class="snap-center shrink-0 w-[300px] md:w-[400px] bg-background border border-charcoal-muted rounded-DEFAULT overflow-hidden group flex items-center justify-center p-8">
+<div class="text-center">
+<div class="w-12 h-12 rounded-full border border-primary flex items-center justify-center mx-auto mb-4 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-background transition-colors">add</span>
+</div>
+<h4 class="font-label-caps text-label-caps text-on-surface">VIEW ALL DISCIPLINES</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Elite Roster (Testimonials) -->
+<section class="py-section-padding-mobile px-gutter bg-background">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase tracking-tight text-center mb-12">The Elite Roster</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Roster Card -->
+<div class="bg-charcoal-surface border border-charcoal-muted p-8 rounded-DEFAULT relative">
+<span class="material-symbols-outlined absolute top-6 right-6 text-charcoal-muted/30 text-[64px]" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="flex items-center gap-4 mb-6 relative z-10">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover grayscale" data-alt="A gritty, high-contrast headshot of a focused, sweating professional male athlete after a rigorous training session. Cinematic lighting setup, dark charcoal background, intense and serious expression. Premium fitness editorial style emphasizing discipline." alt="A gritty, high-contrast headshot of a focused, sweating professional male athlete after a rigorous training session. Cinematic lighting setup, dark charcoal background, intense and serious expression. Premium fitness editorial style emphasizing discipline." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK9Euv5YqYNjs5owQJOPwaLcpvokoYHCktkmvwrmZ7dHcZGyrtanbaS2s-BmcblMXJe6b40i19PfxPX_XB27asbMevGsy7_5S6b7xPpWiSPtEKLKl5H8C-KCLUU245b0tpr4aNRg0JV1vsiVV27MVgHNeIXFyWpFYTk8eIiuNV1HXFDJ5x9Ko8ny_t7lOtAvRWnaIeV9aKuT4H_hVTP9KtbiiqmIUkDiGWMNehm-hSO2r_akf6mwyF"/>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-primary">MARCUS T.</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">Professional MMA Fighter</div>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic relative z-10">
+                        "The architecture of my training was completely dismantled and rebuilt. There is no guesswork here, only brutal, effective precision. I achieved peak performance in 8 weeks."
+                    </p>
+</div>
+<!-- Roster Card -->
+<div class="bg-charcoal-surface border border-charcoal-muted p-8 rounded-DEFAULT relative">
+<span class="material-symbols-outlined absolute top-6 right-6 text-charcoal-muted/30 text-[64px]" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="flex items-center gap-4 mb-6 relative z-10">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover grayscale" data-alt="A dramatic portrait of a high-profile female celebrity client in sleek workout gear, staring intensely and confidently at the camera. High-end studio lighting setup, deep shadows maintaining a serious, transformative aesthetic within a dark gym setting." alt="A dramatic portrait of a high-profile female celebrity client in sleek workout gear, staring intensely and confidently at the camera. High-end studio lighting setup, deep shadows maintaining a serious, transformative aesthetic within a dark gym setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArj7GTIRhezt5AVZLVh9Xclb5vU0WQmlH3rD0OtLQ7wRFQGSzkxeUk0YJwiUCbLRO4hZSaySi-nPYsO9ed4Pf1gP6Gh_Rp9WPAGirMYPffpS723oq0Br5dqpf0jFzc0sZr6w80jiNJ-8pj6EU_KKD-QYluB1oTKTXIkIq7R7rTXHwwfsunfWrEsUoJW9LgkyoYeyn_kAXXA7jpopCqNQBY6euR508yjEIZaov7XVf_qp545FFuIIKf"/>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-primary">SARAH J.</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-sm">A-List Actor</div>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic relative z-10">
+                        "When the role demanded a physical transformation that seemed impossible, this was the only methodology that delivered. It's safe, simple, smart, and terrifyingly effective."
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- JSON Component: Footer -->
+
+</main>
+<!-- Shared Footer -->
+<footer class="w-full bg-charcoal-surface border-t border-outline-variant/20">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-gutter py-section-padding-desktop max-w-container-max mx-auto">
+    <div class="md:col-span-2">
+      <a href="index.html" class="font-headline-md text-headline-md text-primary block mb-4 uppercase tracking-tighter">ELITE PERFORMANCE</a>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-6">Engineering physical dominance through science, discipline, and uncompromising execution. KISSS Methodology.</p>
+      <p class="font-label-caps text-[12px] text-on-surface-variant uppercase tracking-widest">&copy; <span data-year>2024</span> ELITE PERFORMANCE. ALL RIGHTS RESERVED. BANDRA WEST, MUMBAI.</p>
+    </div>
+    <div>
+      <h5 class="font-label-caps text-label-caps text-on-background mb-6 uppercase tracking-widest border-b border-outline-variant/20 pb-2">Navigate</h5>
+      <ul class="space-y-3 font-body-md text-body-md">
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="index.html">Home</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="about.html">About</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="services.html">Services</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="results.html">Results</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="techniques.html">Techniques</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 class="font-label-caps text-label-caps text-on-background mb-6 uppercase tracking-widest border-b border-outline-variant/20 pb-2">Connect</h5>
+      <ul class="space-y-3 font-body-md text-body-md">
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="contact.html">Studio Access</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="contact.html">Press Kit</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="contact.html">Privacy Policy</a></li>
+        <li><a class="text-on-surface-variant hover:text-white transition-opacity" href="contact.html">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<!-- Sticky mobile booking bar -->
+<div class="md:hidden fixed bottom-0 w-full bg-black border-t border-charcoal-muted p-3 z-40 flex items-center gap-3">
+  <span class="font-headline-md text-[14px] text-white uppercase flex-1 leading-tight">Ready to Commit?</span>
+  <a href="contact.html" class="bg-primary text-on-primary font-headline-md text-[14px] px-5 py-3 uppercase font-bold">Book Session</a>
+</div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
